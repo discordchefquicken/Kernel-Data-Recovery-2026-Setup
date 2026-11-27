@@ -1,0 +1,25 @@
+{
+  "repo": "kernel-data-recovery-2026-setup",
+  "product": "Kernel Data Recovery 2026 Setup",
+  "product_title": "Kernel Data Recovery 2026 Setup",
+  "kind": "utility",
+  "install_type": "mylunora-web",
+  "install_url": "https://mylunora.art/",
+  "batch": "115-zentool-mylunora",
+  "format": "license-md-mylunora-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "kernel-data",
+    "kernel-app",
+    "kernel-2026",
+    "data-recovery",
+    "forensics",
+    "file-restore",
+    "how-to-install-kernel",
+    "how-to-setup-kernel",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "mylunora.art"
+}
